@@ -1,0 +1,9 @@
+tensorflow==2.13.0
+numpy
+matplotlib
+opencv-python
+librosa
+ffmpeg-python
+scikit-learn
+tqdm
+pandas
